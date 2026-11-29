@@ -14,15 +14,15 @@ x install immich
 
 ## Code insight
 
-Total: **536,990** lines of code across **2701** files in the top 5 languages.
+Total: **538,869** lines of code across **2702** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 220,538 | 0 | 0 | 169 |
-| TypeScript | 164,607 | 4,344 | 24,682 | 1237 |
+| Json | 220,534 | 0 | 0 | 169 |
+| TypeScript | 164,440 | 4,341 | 24,644 | 1239 |
 | Dart | 79,902 | 2,867 | 13,078 | 859 |
-| Yaml | 24,177 | 268 | 5,644 | 22 |
-| Svelte | 17,582 | 198 | 1,367 | 414 |
+| Yaml | 24,174 | 268 | 5,644 | 22 |
+| Svelte | 17,533 | 198 | 1,364 | 413 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **536,990** lines of code across **2701** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.4.2` (2026-11-18)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-29
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 120,293 · **Forks**: 7,713 · **Open issues**: 9,836 · **Contributors**: 2,421
+- **Stars**: 120,391 · **Forks**: 7,721 · **Open issues**: 9,841 · **Contributors**: 2,421
 
 ## Totals (cumulative)
 
-- **Releases**: 327 · **Merged PRs**: 11185 · **Open PRs**: 198 · **Closed issues**: 9345 · **Open issues**: 491 · **Commits**: 11754
+- **Releases**: 327 · **Merged PRs**: 11195 · **Open PRs**: 204 · **Closed issues**: 9366 · **Open issues**: 475 · **Commits**: 11764
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 7 | 387 | 72 | 118 | 49 | 375 |
-| last60d | 2026-09-29 | 15 | 725 | 92 | 293 | 112 | 772 |
-| 90d | 2026-08-30 | 21 | 1001 | 110 | 477 | 149 | 1041 |
-| last180d | 2026-06-01 | 31 | 1766 | 168 | 1063 | 255 | 2424 |
-| 360d | 2025-12-03 | 47 | 3147 | 195 | 2146 | 347 | 4832 |
-| last720d | 2024-12-08 | 100 | 6067 | 198 | 5101 | 467 | 5961 |
+| 30d | 2026-10-30 | 7 | 379 | 81 | 119 | 51 | 313 |
+| last60d | 2026-09-30 | 14 | 716 | 100 | 291 | 114 | 697 |
+| 90d | 2026-08-31 | 21 | 997 | 117 | 474 | 149 | 1016 |
+| last180d | 2026-06-02 | 31 | 1764 | 174 | 1066 | 254 | 2354 |
+| 360d | 2025-12-04 | 47 | 3152 | 201 | 2153 | 341 | 4812 |
+| last720d | 2024-12-09 | 100 | 6073 | 204 | 5114 | 451 | 5968 |
 
 ## Release assets
 
@@ -70,6 +70,15 @@ Total: **536,990** lines of code across **2701** files in the top 5 languages.
 | [hwaccel.transcoding.yml](https://github.com/immich-app/immich/releases/download/v3.4.2/hwaccel.transcoding.yml) | 1.6 KiB | `other` |
 | [prometheus.yml](https://github.com/immich-app/immich/releases/download/v3.4.2/prometheus.yml) | 260 B | `other` |
 
+## Distribution status
+
+Reported by **27** distros on [repology.org](https://repology.org/project/immich). **12** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.4.2` | ✅ latest |
+| Nix unstable | `3.4.2` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for immich lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `immich` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -79,4 +88,4 @@ Install metadata for immich lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:45:56Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:21:25Z._
