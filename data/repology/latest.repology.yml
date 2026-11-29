@@ -24,21 +24,6 @@
     - countmurphy@aur
   licenses:
     - AGPL-3.0-only
-- repo: nix_stable_24_11
-  srcname: immich
-  visiblename: immich
-  version: 1.131.3
-  origversion: null
-  status: outdated
-  summary: Self-hosted photo and video backup solution
-  maintainers:
-    - rschuetz17@gmail.com
-    - supermanitu@gmail.com
-    - contact@scrumplex.net
-    - titaniumtown@proton.me
-  licenses:
-    - AGPL-3.0-only
-    - CC-BY-4.0
 - repo: aur
   srcname: immich-machine-learning
   binname: immich-machine-learning
@@ -93,7 +78,7 @@
   binname: immich-cli
   visiblename: www/immich-cli
   version: 3.4.2
-  origversion: null
+  origversion: 3.4.2_1
   status: newest
   summary: Command line interface for Immich
   maintainers:
@@ -105,7 +90,7 @@
   binname: immich-ml
   visiblename: www/immich-ml
   version: 3.4.2
-  origversion: null
+  origversion: 3.4.2_1
   status: newest
   summary: Machine-learning service for Immich
   maintainers:
@@ -117,7 +102,7 @@
   binname: immich
   visiblename: www/immich
   version: 3.4.2
-  origversion: null
+  origversion: 3.4.2_1
   status: newest
   summary: High performance self-hosted photo and video management solution
   maintainers:
@@ -143,6 +128,21 @@
     - peshogo+nixpkgs@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_24_11
+  srcname: immich
+  visiblename: immich
+  version: 1.131.3
+  origversion: null
+  status: outdated
+  summary: Self-hosted photo and video backup solution
+  maintainers:
+    - rschuetz17@gmail.com
+    - supermanitu@gmail.com
+    - contact@scrumplex.net
+    - titaniumtown@proton.me
+  licenses:
+    - AGPL-3.0-only
+    - CC-BY-4.0
 - repo: nix_stable_24_11
   srcname: immich-machine-learning
   visiblename: immich-machine-learning
