@@ -38,22 +38,22 @@ Total: **538,869** lines of code across **2702** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 120,391 · **Forks**: 7,721 · **Open issues**: 9,841 · **Contributors**: 2,421
+- **Stars**: 120,504 · **Forks**: 7,731 · **Open issues**: 9,843 · **Contributors**: 2,420
 
 ## Totals (cumulative)
 
-- **Releases**: 327 · **Merged PRs**: 11195 · **Open PRs**: 204 · **Closed issues**: 9366 · **Open issues**: 475 · **Commits**: 11764
+- **Releases**: 327 · **Merged PRs**: 11196 · **Open PRs**: 203 · **Closed issues**: 9369 · **Open issues**: 474 · **Commits**: 11765
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 7 | 379 | 81 | 119 | 51 | 313 |
-| last60d | 2026-09-30 | 14 | 716 | 100 | 291 | 114 | 697 |
-| 90d | 2026-08-31 | 21 | 997 | 117 | 474 | 149 | 1016 |
-| last180d | 2026-06-02 | 31 | 1764 | 174 | 1066 | 254 | 2354 |
-| 360d | 2025-12-04 | 47 | 3152 | 201 | 2153 | 341 | 4812 |
-| last720d | 2024-12-09 | 100 | 6073 | 204 | 5114 | 451 | 5968 |
+| 30d | 2026-10-31 | 6 | 379 | 79 | 119 | 50 | 315 |
+| last60d | 2026-10-01 | 13 | 702 | 99 | 288 | 112 | 699 |
+| 90d | 2026-09-01 | 20 | 987 | 114 | 471 | 146 | 1018 |
+| last180d | 2026-06-03 | 31 | 1749 | 171 | 1063 | 253 | 2356 |
+| 360d | 2025-12-05 | 47 | 3150 | 200 | 2149 | 338 | 4812 |
+| last720d | 2024-12-10 | 100 | 6068 | 203 | 5110 | 450 | 5968 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for immich lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:21:25Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:17:07Z._
