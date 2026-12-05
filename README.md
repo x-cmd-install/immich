@@ -14,15 +14,15 @@ x install immich
 
 ## Code insight
 
-Total: **541,607** lines of code across **2710** files in the top 5 languages.
+Total: **548,743** lines of code across **2717** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 220,828 | 0 | 0 | 169 |
-| TypeScript | 166,521 | 4,349 | 24,952 | 1243 |
-| Dart | 80,057 | 2,865 | 13,099 | 861 |
-| Yaml | 24,177 | 268 | 5,643 | 22 |
-| Svelte | 17,626 | 199 | 1,366 | 415 |
+| Json | 225,724 | 0 | 0 | 170 |
+| TypeScript | 167,704 | 4,389 | 25,152 | 1249 |
+| Dart | 80,284 | 2,865 | 13,123 | 861 |
+| Yaml | 24,167 | 268 | 5,640 | 22 |
+| Svelte | 17,794 | 199 | 1,381 | 415 |
 
 ## Source
 
@@ -32,28 +32,28 @@ Total: **541,607** lines of code across **2710** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v3.4.2` (2026-11-18)
+- **Latest**: `v4.0.0-rc.0` (2026-11-18)
 - **Last commit**: 2026-12-04
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 120,813 · **Forks**: 7,760 · **Open issues**: 9,853 · **Contributors**: 2,424
+- **Stars**: 120,877 · **Forks**: 7,776 · **Open issues**: 9,865 · **Contributors**: 2,430
 
 ## Totals (cumulative)
 
-- **Releases**: 327 · **Merged PRs**: 11263 · **Open PRs**: 166 · **Closed issues**: 9386 · **Open issues**: 467 · **Commits**: 11832
+- **Releases**: 328 · **Merged PRs**: 11277 · **Open PRs**: 172 · **Closed issues**: 9394 · **Open issues**: 471 · **Commits**: 11847
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 6 | 380 | 48 | 112 | 45 | 397 |
-| last60d | 2026-10-05 | 12 | 710 | 65 | 268 | 108 | 781 |
-| 90d | 2026-09-05 | 19 | 1013 | 80 | 465 | 142 | 1100 |
-| last180d | 2026-06-07 | 31 | 1789 | 132 | 1062 | 244 | 2438 |
-| 360d | 2025-12-09 | 47 | 3188 | 163 | 2140 | 331 | 4892 |
-| last720d | 2024-12-14 | 100 | 6118 | 166 | 5099 | 443 | 6012 |
+| 30d | 2026-11-05 | 5 | 368 | 56 | 112 | 52 | 425 |
+| last60d | 2026-10-06 | 13 | 693 | 72 | 268 | 113 | 809 |
+| 90d | 2026-09-06 | 20 | 1025 | 87 | 466 | 147 | 1128 |
+| last180d | 2026-06-08 | 32 | 1789 | 137 | 1063 | 248 | 2466 |
+| 360d | 2025-12-10 | 48 | 3196 | 169 | 2142 | 334 | 4920 |
+| last720d | 2024-12-15 | 100 | 6130 | 172 | 5099 | 448 | 6024 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for immich lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:51:21Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:37:40Z._
