@@ -38,22 +38,22 @@ Total: **548,743** lines of code across **2717** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 120,877 · **Forks**: 7,776 · **Open issues**: 9,865 · **Contributors**: 2,430
+- **Stars**: 120,941 · **Forks**: 7,785 · **Open issues**: 9,869 · **Contributors**: 2,430
 
 ## Totals (cumulative)
 
-- **Releases**: 328 · **Merged PRs**: 11277 · **Open PRs**: 172 · **Closed issues**: 9394 · **Open issues**: 471 · **Commits**: 11847
+- **Releases**: 328 · **Merged PRs**: 11277 · **Open PRs**: 174 · **Closed issues**: 9400 · **Open issues**: 469 · **Commits**: 11847
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 5 | 368 | 56 | 112 | 52 | 425 |
-| last60d | 2026-10-06 | 13 | 693 | 72 | 268 | 113 | 809 |
-| 90d | 2026-09-06 | 20 | 1025 | 87 | 466 | 147 | 1128 |
-| last180d | 2026-06-08 | 32 | 1789 | 137 | 1063 | 248 | 2466 |
-| 360d | 2025-12-10 | 48 | 3196 | 169 | 2142 | 334 | 4920 |
-| last720d | 2024-12-15 | 100 | 6130 | 172 | 5099 | 448 | 6024 |
+| 30d | 2026-11-06 | 5 | 355 | 57 | 114 | 50 | 319 |
+| last60d | 2026-10-07 | 13 | 684 | 74 | 272 | 108 | 731 |
+| 90d | 2026-09-07 | 20 | 1024 | 88 | 468 | 144 | 1091 |
+| last180d | 2026-06-09 | 32 | 1774 | 138 | 1064 | 245 | 2234 |
+| 360d | 2025-12-11 | 48 | 3189 | 171 | 2142 | 330 | 4800 |
+| last720d | 2024-12-16 | 100 | 6127 | 174 | 5099 | 446 | 6023 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for immich lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:37:40Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:26:26Z._
