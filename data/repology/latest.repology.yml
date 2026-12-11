@@ -292,6 +292,49 @@
   licenses:
     - AGPL-3.0-only
     - CC-BY-4.0
+- repo: nix_stable_26_11
+  srcname: immich
+  visiblename: immich
+  version: 3.4.2
+  origversion: null
+  status: newest
+  summary: Self-hosted photo and video backup solution
+  maintainers:
+    - me@diogotc.com
+    - nix@dotlambda.de
+    - supermanitu@gmail.com
+    - contact@scrumplex.net
+    - titaniumtown@proton.me
+  licenses:
+    - AGPL-3.0-only
+    - CC-BY-4.0
+- repo: nix_stable_26_11
+  srcname: immich-cli
+  visiblename: immich-cli
+  version: 3.4.2
+  origversion: null
+  status: newest
+  summary: Self-hosted photo and video backup solution (command line interface)
+  maintainers:
+    - supermanitu@gmail.com
+  licenses:
+    - AGPL-3.0-only
+- repo: nix_stable_26_11
+  srcname: immich-ml
+  visiblename: immich-ml
+  version: 3.4.2
+  origversion: null
+  status: newest
+  summary: Self-hosted photo and video backup solution (machine learning component)
+  maintainers:
+    - me@diogotc.com
+    - nix@dotlambda.de
+    - supermanitu@gmail.com
+    - contact@scrumplex.net
+    - titaniumtown@proton.me
+  licenses:
+    - AGPL-3.0-only
+    - CC-BY-4.0
 - repo: nix_unstable
   srcname: immich
   visiblename: immich
