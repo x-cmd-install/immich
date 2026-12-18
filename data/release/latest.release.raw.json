@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 71851869,
       "digest": "sha256:41c8666be7f9f2afdfa21d834b443ad0b1081d9af0bf3987c7118d9ad44cfc01",
-      "download_count": 11217,
+      "download_count": 17256,
       "created_at": "2026-12-16T17:23:12Z",
       "updated_at": "2026-12-16T17:23:27Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v3.4.3/app-arm64-v8a-release.apk"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 66072457,
       "digest": "sha256:f3c6bea7afb0b366dcf3afe08d8c9ad83d88adf8d202b293de903adcd2c44ea6",
-      "download_count": 74,
+      "download_count": 138,
       "created_at": "2026-12-16T17:23:12Z",
       "updated_at": "2026-12-16T17:23:17Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v3.4.3/app-armeabi-v7a-release.apk"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 187294981,
       "digest": "sha256:5115e464cf4e79540cd8bcc61d1df03f590c8666b5458ce77550d16cc0db6532",
-      "download_count": 201,
+      "download_count": 446,
       "created_at": "2026-12-16T17:23:12Z",
       "updated_at": "2026-12-16T17:23:21Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v3.4.3/app-release.apk"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 74997431,
       "digest": "sha256:e464d29228af9a458ac50bf8dc9d35b5bf46f74cec3436c4bb73d6e8b49a9aca",
-      "download_count": 61,
+      "download_count": 119,
       "created_at": "2026-12-16T17:23:12Z",
       "updated_at": "2026-12-16T17:23:16Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v3.4.3/app-x86_64-release.apk"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3322,
       "digest": "sha256:8a054638b78a7f928ac78b9b3a8418b61ae62af375a70902958f861dcff38fdc",
-      "download_count": 110,
+      "download_count": 206,
       "created_at": "2026-12-16T17:23:11Z",
       "updated_at": "2026-12-16T17:23:12Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v3.4.3/docker-compose.rootless.yml"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2903,
       "digest": "sha256:1455e3f474687cb96ecb2eab23a0a7268ac5515b094022c66f3902ceb7f0a564",
-      "download_count": 4435,
+      "download_count": 9817,
       "created_at": "2026-12-16T17:23:11Z",
       "updated_at": "2026-12-16T17:23:12Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v3.4.3/docker-compose.yml"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 979,
       "digest": "sha256:dda820cecbcf5fd5d6afecc54107bbd3c973088c631d380dfc83e9f0f2c6b210",
-      "download_count": 1978,
+      "download_count": 4540,
       "created_at": "2026-12-16T17:23:11Z",
       "updated_at": "2026-12-16T17:23:12Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v3.4.3/example.env"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1265,
       "digest": "sha256:4a1805c18c1ed7aea75fd5681ccf4eb6a9ad224fe1738bcf01a784b2cf828cdd",
-      "download_count": 316,
+      "download_count": 618,
       "created_at": "2026-12-16T17:23:11Z",
       "updated_at": "2026-12-16T17:23:12Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v3.4.3/hwaccel.ml.yml"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1679,
       "digest": "sha256:a50d01758fdbd468270ef7104dce6f282e217ef916238098ac94a70ca8e4c326",
-      "download_count": 310,
+      "download_count": 605,
       "created_at": "2026-12-16T17:23:11Z",
       "updated_at": "2026-12-16T17:23:12Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v3.4.3/hwaccel.transcoding.yml"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 260,
       "digest": "sha256:4e5fe9d3019df2d1cad4c865e87f9037d98e5f0c3bf28cd509f4f86e6829ae93",
-      "download_count": 52,
+      "download_count": 93,
       "created_at": "2026-12-16T17:23:12Z",
       "updated_at": "2026-12-16T17:23:12Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v3.4.3/prometheus.yml"
@@ -402,15 +402,15 @@
   "body": "A critical CVE that allows RCE through exiftool when uploading files has been fixed. We urge people to update quickly. \r\n\r\n## What's Changed\r\n### 🐛 Bug fixes\r\n* fix: prometheus exporter listening by @danieldietzler in https://github.com/immich-app/immich/pull/33480\r\n* fix(server): ignore exiftool json tags by @jrasm91 in https://github.com/immich-app/immich/pull/34126\r\n\r\n**Full Changelog**: https://github.com/immich-app/immich/compare/v3.4.2...v3.4.3\r\n",
   "reactions": {
     "url": "https://api.github.com/repos/immich-app/immich/releases/485185672/reactions",
-    "total_count": 89,
-    "+1": 29,
+    "total_count": 115,
+    "+1": 46,
     "-1": 0,
     "laugh": 0,
-    "hooray": 1,
+    "hooray": 2,
     "confused": 0,
-    "heart": 39,
+    "heart": 45,
     "rocket": 10,
-    "eyes": 10
+    "eyes": 12
   },
   "mentions_count": 2
 }
