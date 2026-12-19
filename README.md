@@ -14,15 +14,15 @@ x install immich
 
 ## Code insight
 
-Total: **553,142** lines of code across **2738** files in the top 5 languages.
+Total: **553,294** lines of code across **2738** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 226,564 | 0 | 0 | 170 |
-| TypeScript | 170,757 | 4,442 | 25,562 | 1268 |
+| Json | 226,569 | 0 | 0 | 170 |
+| TypeScript | 170,900 | 4,442 | 25,591 | 1268 |
 | Dart | 80,771 | 2,861 | 13,206 | 864 |
 | Yaml | 24,226 | 268 | 5,652 | 22 |
-| Svelte | 17,774 | 196 | 1,380 | 414 |
+| Svelte | 17,778 | 196 | 1,380 | 414 |
 
 ## Source
 
@@ -32,52 +32,43 @@ Total: **553,142** lines of code across **2738** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v4.0.0-rc.3` (2026-12-16)
-- **Last commit**: 2026-12-17
+- **Latest**: `v4.0.0` (2026-12-18)
+- **Last commit**: 2026-12-19
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 121,742 · **Forks**: 7,907 · **Open issues**: 9,933 · **Contributors**: 2,435
+- **Stars**: 121,881 · **Forks**: 7,927 · **Open issues**: 9,955 · **Contributors**: 2,437
 
 ## Totals (cumulative)
 
-- **Releases**: 332 · **Merged PRs**: 11430 · **Open PRs**: 176 · **Closed issues**: 9473 · **Open issues**: 460 · **Commits**: 11941
+- **Releases**: 333 · **Merged PRs**: 11442 · **Open PRs**: 175 · **Closed issues**: 9488 · **Open issues**: 467 · **Commits**: 11950
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 6 | 317 | 50 | 109 | 30 | 327 |
-| last60d | 2026-10-19 | 14 | 732 | 70 | 240 | 75 | 755 |
-| 90d | 2026-09-19 | 21 | 1063 | 85 | 436 | 122 | 1140 |
-| last180d | 2026-06-21 | 33 | 1803 | 132 | 1077 | 235 | 2230 |
-| 360d | 2025-12-23 | 50 | 3275 | 172 | 2134 | 317 | 4853 |
-| last720d | 2024-12-28 | 100 | 6238 | 176 | 5099 | 437 | 6072 |
+| 30d | 2026-11-19 | 6 | 308 | 50 | 121 | 37 | 338 |
+| last60d | 2026-10-20 | 15 | 719 | 71 | 250 | 83 | 766 |
+| 90d | 2026-09-20 | 22 | 1075 | 86 | 444 | 130 | 1151 |
+| last180d | 2026-06-22 | 34 | 1803 | 132 | 1090 | 242 | 2241 |
+| 360d | 2025-12-24 | 51 | 3285 | 171 | 2144 | 324 | 4864 |
+| last720d | 2024-12-29 | 100 | 6250 | 175 | 5109 | 444 | 6080 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [app-arm64-v8a-release.apk](https://github.com/immich-app/immich/releases/download/v3.4.3/app-arm64-v8a-release.apk) | 68.5 MiB | `other` |
-| [app-armeabi-v7a-release.apk](https://github.com/immich-app/immich/releases/download/v3.4.3/app-armeabi-v7a-release.apk) | 63.0 MiB | `other` |
-| [app-release.apk](https://github.com/immich-app/immich/releases/download/v3.4.3/app-release.apk) | 178.6 MiB | `other` |
-| [app-x86_64-release.apk](https://github.com/immich-app/immich/releases/download/v3.4.3/app-x86_64-release.apk) | 71.5 MiB | `other` |
-| [docker-compose.rootless.yml](https://github.com/immich-app/immich/releases/download/v3.4.3/docker-compose.rootless.yml) | 3.2 KiB | `other` |
-| [docker-compose.yml](https://github.com/immich-app/immich/releases/download/v3.4.3/docker-compose.yml) | 2.8 KiB | `other` |
-| [example.env](https://github.com/immich-app/immich/releases/download/v3.4.3/example.env) | 979 B | `other` |
-| [hwaccel.ml.yml](https://github.com/immich-app/immich/releases/download/v3.4.3/hwaccel.ml.yml) | 1.2 KiB | `other` |
-| [hwaccel.transcoding.yml](https://github.com/immich-app/immich/releases/download/v3.4.3/hwaccel.transcoding.yml) | 1.6 KiB | `other` |
-| [prometheus.yml](https://github.com/immich-app/immich/releases/download/v3.4.3/prometheus.yml) | 260 B | `other` |
-
-## Distribution status
-
-Reported by **30** distros on [repology.org](https://repology.org/project/immich). **13** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `3.4.3` | ✅ latest |
-| Nix unstable | `3.4.3` | ✅ latest |
+| [app-arm64-v8a-release.apk](https://github.com/immich-app/immich/releases/download/v4.0.0/app-arm64-v8a-release.apk) | 70.6 MiB | `other` |
+| [app-armeabi-v7a-release.apk](https://github.com/immich-app/immich/releases/download/v4.0.0/app-armeabi-v7a-release.apk) | 63.4 MiB | `other` |
+| [app-release.apk](https://github.com/immich-app/immich/releases/download/v4.0.0/app-release.apk) | 185.2 MiB | `other` |
+| [app-x86_64-release.apk](https://github.com/immich-app/immich/releases/download/v4.0.0/app-x86_64-release.apk) | 75.5 MiB | `other` |
+| [docker-compose.rootless.yml](https://github.com/immich-app/immich/releases/download/v4.0.0/docker-compose.rootless.yml) | 3.1 KiB | `other` |
+| [docker-compose.yml](https://github.com/immich-app/immich/releases/download/v4.0.0/docker-compose.yml) | 2.7 KiB | `other` |
+| [example.env](https://github.com/immich-app/immich/releases/download/v4.0.0/example.env) | 979 B | `other` |
+| [hwaccel.ml.yml](https://github.com/immich-app/immich/releases/download/v4.0.0/hwaccel.ml.yml) | 1.2 KiB | `other` |
+| [hwaccel.transcoding.yml](https://github.com/immich-app/immich/releases/download/v4.0.0/hwaccel.transcoding.yml) | 1.6 KiB | `other` |
+| [prometheus.yml](https://github.com/immich-app/immich/releases/download/v4.0.0/prometheus.yml) | 260 B | `other` |
 
 ## Improve this data
 
@@ -88,4 +79,4 @@ Install metadata for immich lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:10:00Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:04:32Z._

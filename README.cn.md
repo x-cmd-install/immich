@@ -14,15 +14,15 @@ x install immich
 
 ## 代码洞察
 
-合计: **553,142** 行代码（覆盖前 5 种语言、共 **2738** 个文件）。
+合计: **553,294** 行代码（覆盖前 5 种语言、共 **2738** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Json | 226,564 | 0 | 0 | 170 |
-| TypeScript | 170,757 | 4,442 | 25,562 | 1268 |
+| Json | 226,569 | 0 | 0 | 170 |
+| TypeScript | 170,900 | 4,442 | 25,591 | 1268 |
 | Dart | 80,771 | 2,861 | 13,206 | 864 |
 | Yaml | 24,226 | 268 | 5,652 | 22 |
-| Svelte | 17,774 | 196 | 1,380 | 414 |
+| Svelte | 17,778 | 196 | 1,380 | 414 |
 
 ## 源代码
 
@@ -32,52 +32,43 @@ x install immich
 
 ## 发布
 
-- **最新版本**: `v4.0.0-rc.3` (2026-12-16)
-- **最近提交**: 2026-12-17
+- **最新版本**: `v4.0.0` (2026-12-18)
+- **最近提交**: 2026-12-19
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 121,742 · **Fork**: 7,907 · **开放 issue**: 9,933 · **贡献者**: 2,435
+- **Star**: 121,881 · **Fork**: 7,927 · **开放 issue**: 9,955 · **贡献者**: 2,437
 
 ## 累计统计
 
-- **发布数**: 332 · **已合并 PR**: 11430 · **开放 PR**: 176 · **已关闭 issue**: 9473 · **开放 issue**: 460 · **提交数**: 11941
+- **发布数**: 333 · **已合并 PR**: 11442 · **开放 PR**: 175 · **已关闭 issue**: 9488 · **开放 issue**: 467 · **提交数**: 11950
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 6 | 317 | 50 | 109 | 30 | 327 |
-| last60d | 2026-10-19 | 14 | 732 | 70 | 240 | 75 | 755 |
-| 90d | 2026-09-19 | 21 | 1063 | 85 | 436 | 122 | 1140 |
-| last180d | 2026-06-21 | 33 | 1803 | 132 | 1077 | 235 | 2230 |
-| 360d | 2025-12-23 | 50 | 3275 | 172 | 2134 | 317 | 4853 |
-| last720d | 2024-12-28 | 100 | 6238 | 176 | 5099 | 437 | 6072 |
+| 30d | 2026-11-19 | 6 | 308 | 50 | 121 | 37 | 338 |
+| last60d | 2026-10-20 | 15 | 719 | 71 | 250 | 83 | 766 |
+| 90d | 2026-09-20 | 22 | 1075 | 86 | 444 | 130 | 1151 |
+| last180d | 2026-06-22 | 34 | 1803 | 132 | 1090 | 242 | 2241 |
+| 360d | 2025-12-24 | 51 | 3285 | 171 | 2144 | 324 | 4864 |
+| last720d | 2024-12-29 | 100 | 6250 | 175 | 5109 | 444 | 6080 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [app-arm64-v8a-release.apk](https://github.com/immich-app/immich/releases/download/v3.4.3/app-arm64-v8a-release.apk) | 68.5 MiB | `other` |
-| [app-armeabi-v7a-release.apk](https://github.com/immich-app/immich/releases/download/v3.4.3/app-armeabi-v7a-release.apk) | 63.0 MiB | `other` |
-| [app-release.apk](https://github.com/immich-app/immich/releases/download/v3.4.3/app-release.apk) | 178.6 MiB | `other` |
-| [app-x86_64-release.apk](https://github.com/immich-app/immich/releases/download/v3.4.3/app-x86_64-release.apk) | 71.5 MiB | `other` |
-| [docker-compose.rootless.yml](https://github.com/immich-app/immich/releases/download/v3.4.3/docker-compose.rootless.yml) | 3.2 KiB | `other` |
-| [docker-compose.yml](https://github.com/immich-app/immich/releases/download/v3.4.3/docker-compose.yml) | 2.8 KiB | `other` |
-| [example.env](https://github.com/immich-app/immich/releases/download/v3.4.3/example.env) | 979 B | `other` |
-| [hwaccel.ml.yml](https://github.com/immich-app/immich/releases/download/v3.4.3/hwaccel.ml.yml) | 1.2 KiB | `other` |
-| [hwaccel.transcoding.yml](https://github.com/immich-app/immich/releases/download/v3.4.3/hwaccel.transcoding.yml) | 1.6 KiB | `other` |
-| [prometheus.yml](https://github.com/immich-app/immich/releases/download/v3.4.3/prometheus.yml) | 260 B | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/immich) 上共有 **30** 个发行版报告此项目。**13** 个 ✅ 已是最新上游版本，**15** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `3.4.3` | ✅ latest |
-| Nix unstable | `3.4.3` | ✅ latest |
+| [app-arm64-v8a-release.apk](https://github.com/immich-app/immich/releases/download/v4.0.0/app-arm64-v8a-release.apk) | 70.6 MiB | `other` |
+| [app-armeabi-v7a-release.apk](https://github.com/immich-app/immich/releases/download/v4.0.0/app-armeabi-v7a-release.apk) | 63.4 MiB | `other` |
+| [app-release.apk](https://github.com/immich-app/immich/releases/download/v4.0.0/app-release.apk) | 185.2 MiB | `other` |
+| [app-x86_64-release.apk](https://github.com/immich-app/immich/releases/download/v4.0.0/app-x86_64-release.apk) | 75.5 MiB | `other` |
+| [docker-compose.rootless.yml](https://github.com/immich-app/immich/releases/download/v4.0.0/docker-compose.rootless.yml) | 3.1 KiB | `other` |
+| [docker-compose.yml](https://github.com/immich-app/immich/releases/download/v4.0.0/docker-compose.yml) | 2.7 KiB | `other` |
+| [example.env](https://github.com/immich-app/immich/releases/download/v4.0.0/example.env) | 979 B | `other` |
+| [hwaccel.ml.yml](https://github.com/immich-app/immich/releases/download/v4.0.0/hwaccel.ml.yml) | 1.2 KiB | `other` |
+| [hwaccel.transcoding.yml](https://github.com/immich-app/immich/releases/download/v4.0.0/hwaccel.transcoding.yml) | 1.6 KiB | `other` |
+| [prometheus.yml](https://github.com/immich-app/immich/releases/download/v4.0.0/prometheus.yml) | 260 B | `other` |
 
 ## 改进这些数据
 
@@ -88,4 +79,4 @@ immich 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261218.yml` · 2026-12-18T05:10:02Z._
+_数据快照: `data/card/261219.yml` · 2026-12-19T05:04:32Z._
