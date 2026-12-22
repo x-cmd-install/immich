@@ -1,0 +1,246 @@
+about:
+  description: "High performance self-hosted photo and video management solution."
+  license: AGPL-3.0
+  homepage: https://immich.app
+  head: 91da5e3
+  archived: false
+  latestVersion: "v4.0.1"
+  latestRelease: "v4.0.1"
+  latestPrerelease: "v4.0.0-rc.3"
+  collectedAt: 2026-12-22T06:36:55Z
+timeline:
+  created: 2022-02-03
+  lastCommit: 2026-12-22
+  lastVersion: 2026-12-21
+  lastRelease: 2026-12-21
+  lastPrerelease: 2026-12-16
+popularity:
+  star: 123482
+  watcher: 405
+  fork: 8022
+  release: 334
+  contributor: 2438
+  pullRequest: 14213
+  issue: 10001
+language:
+  TypeScript: 7357069
+  Dart: 3463458
+  Svelte: 1433075
+  Python: 271146
+  Rust: 210667
+  Kotlin: 161743
+  Swift: 124340
+  JavaScript: 20268
+  Shell: 19499
+  Ruby: 16409
+  Dockerfile: 16371
+  C++: 10309
+  HCL: 5259
+  CSS: 4914
+  HTML: 4627
+  Objective-C: 393
+  Go Template: 207
+totalBytes: 13119754
+recent:
+  last30d:
+    since: 2026-11-22
+    release: 7
+    mergedPR: 310
+    openPR: 72
+    closedIssue: 155
+    openIssue: 37
+    commit: 276
+  last60d:
+    since: 2026-10-23
+    release: 14
+    mergedPR: 717
+    openPR: 90
+    closedIssue: 284
+    openIssue: 81
+    commit: 704
+  last90d:
+    since: 2026-09-23
+    release: 23
+    mergedPR: 1091
+    openPR: 105
+    closedIssue: 477
+    openIssue: 127
+    commit: 1128
+  last180d:
+    since: 2026-06-25
+    release: 35
+    mergedPR: 1807
+    openPR: 150
+    closedIssue: 1126
+    openIssue: 238
+    commit: 2171
+  last360d:
+    since: 2025-12-27
+    release: 52
+    mergedPR: 3312
+    openPR: 191
+    closedIssue: 2174
+    openIssue: 322
+    commit: 4875
+  last720d:
+    since: 2025-01-01
+    release: 100
+    mergedPR: 6277
+    openPR: 195
+    closedIssue: 5135
+    openIssue: 443
+    commit: 6100
+total:
+  release: 334
+  mergedPR: 11474
+  openPR: 195
+  closedIssue: 9535
+  openIssue: 466
+  commit: 11970
+---
+path: /home/runner/.x-repo/github.com/immich-app/immich
+collectedAt: 2026-12-22T06:37:29Z
+loc:
+  Json:
+    code: 226662
+    comments: 0
+    blanks: 0
+    files: 170
+  TypeScript:
+    code: 171046
+    comments: 4422
+    blanks: 25617
+    files: 1270
+  Dart:
+    code: 80771
+    comments: 2861
+    blanks: 13206
+    files: 864
+  Yaml:
+    code: 24126
+    comments: 268
+    blanks: 5619
+    files: 22
+  Svelte:
+    code: 17767
+    comments: 170
+    blanks: 1379
+    files: 413
+  Sql:
+    code: 10187
+    comments: 462
+    blanks: 422
+    files: 40
+  Rust:
+    code: 5380
+    comments: 206
+    blanks: 463
+    files: 37
+  Python:
+    code: 5253
+    comments: 82
+    blanks: 1308
+    files: 39
+  Kotlin:
+    code: 3915
+    comments: 189
+    blanks: 632
+    files: 36
+  Swift:
+    code: 3122
+    comments: 203
+    blanks: 564
+    files: 29
+  Toml:
+    code: 1076
+    comments: 26
+    blanks: 194
+    files: 21
+  Svg:
+    code: 1069
+    comments: 10
+    blanks: 1
+    files: 33
+  JavaScript:
+    code: 772
+    comments: 59
+    blanks: 50
+    files: 16
+  Tsx:
+    code: 515
+    comments: 9
+    blanks: 71
+    files: 11
+  Xml:
+    code: 493
+    comments: 59
+    blanks: 29
+    files: 20
+  Sh:
+    code: 336
+    comments: 59
+    blanks: 73
+    files: 15
+  Dockerfile:
+    code: 291
+    comments: 11
+    blanks: 98
+    files: 4
+  Css:
+    code: 253
+    comments: 19
+    blanks: 55
+    files: 2
+  Cpp:
+    code: 251
+    comments: 11
+    blanks: 33
+    files: 1
+  Hcl:
+    code: 161
+    comments: 0
+    blanks: 31
+    files: 14
+  Html:
+    code: 62
+    comments: 2
+    blanks: 6
+    files: 1
+  Prolog:
+    code: 37
+    comments: 0
+    blanks: 10
+    files: 1
+  Bash:
+    code: 33
+    comments: 2
+    blanks: 8
+    files: 2
+  XcodeConfig:
+    code: 9
+    comments: 19
+    blanks: 5
+    files: 3
+  CHeader:
+    code: 5
+    comments: 1
+    blanks: 1
+    files: 1
+  Markdown:
+    code: 0
+    comments: 7982
+    blanks: 2623
+    files: 122
+  Text:
+    code: 0
+    comments: 2812
+    blanks: 6
+    files: 84
+total:
+  code: 573093
+  comments: 20426
+  blanks: 55506
+  files: 3271
+---
+
+---
