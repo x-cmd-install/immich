@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 73990043,
       "digest": "sha256:4ba64ab6b7251534f660dfff8b413414ab16d739ffe3460994c5a1a3c9840f0c",
-      "download_count": 17152,
+      "download_count": 21326,
       "created_at": "2026-12-21T17:37:58Z",
       "updated_at": "2026-12-21T17:38:02Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v4.0.1/app-arm64-v8a-release.apk"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 66490307,
       "digest": "sha256:630813cd4314883050c2edc9e6ce283409ff6c1f62e98ac080d198e825ed0912",
-      "download_count": 135,
+      "download_count": 204,
       "created_at": "2026-12-21T17:37:58Z",
       "updated_at": "2026-12-21T17:38:02Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v4.0.1/app-armeabi-v7a-release.apk"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 194118975,
       "digest": "sha256:6fbdbcb7f18fa8678c83b7ab06cd12e84e9c341cd2b6f1d002d3cbf21f390a0a",
-      "download_count": 543,
+      "download_count": 859,
       "created_at": "2026-12-21T17:37:58Z",
       "updated_at": "2026-12-21T17:38:05Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v4.0.1/app-release.apk"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 79085301,
       "digest": "sha256:b0899ed3407b10bc13e69677140cf1e2fc3d0ee1bcde332e8441cf507b5cf9e6",
-      "download_count": 114,
+      "download_count": 189,
       "created_at": "2026-12-21T17:37:58Z",
       "updated_at": "2026-12-21T17:38:01Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v4.0.1/app-x86_64-release.apk"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3199,
       "digest": "sha256:53aa5cd0b5e7b96a889881b6b775afef6c8a1e6353a3f71e8084e7aad67ac2be",
-      "download_count": 326,
+      "download_count": 467,
       "created_at": "2026-12-21T17:37:57Z",
       "updated_at": "2026-12-21T17:37:57Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v4.0.1/docker-compose.rootless.yml"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2780,
       "digest": "sha256:d96e7d9233b5117318b7b63576ad16ea85d92d9b633ffd0c70dad0fb132cd42f",
-      "download_count": 16112,
+      "download_count": 26006,
       "created_at": "2026-12-21T17:37:57Z",
       "updated_at": "2026-12-21T17:37:57Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v4.0.1/docker-compose.yml"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 979,
       "digest": "sha256:a0d1ee89b58069577c39079120f8bcb2be145c3f24b32beaf60cbe5e85a1f37d",
-      "download_count": 7736,
+      "download_count": 12594,
       "created_at": "2026-12-21T17:37:57Z",
       "updated_at": "2026-12-21T17:37:57Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v4.0.1/example.env"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1265,
       "digest": "sha256:4a1805c18c1ed7aea75fd5681ccf4eb6a9ad224fe1738bcf01a784b2cf828cdd",
-      "download_count": 1039,
+      "download_count": 1604,
       "created_at": "2026-12-21T17:37:57Z",
       "updated_at": "2026-12-21T17:37:57Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v4.0.1/hwaccel.ml.yml"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1679,
       "digest": "sha256:a50d01758fdbd468270ef7104dce6f282e217ef916238098ac94a70ca8e4c326",
-      "download_count": 1016,
+      "download_count": 1600,
       "created_at": "2026-12-21T17:37:57Z",
       "updated_at": "2026-12-21T17:37:57Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v4.0.1/hwaccel.transcoding.yml"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 260,
       "digest": "sha256:4e5fe9d3019df2d1cad4c865e87f9037d98e5f0c3bf28cd509f4f86e6829ae93",
-      "download_count": 106,
+      "download_count": 143,
       "created_at": "2026-12-21T17:37:58Z",
       "updated_at": "2026-12-21T17:37:58Z",
       "browser_download_url": "https://github.com/immich-app/immich/releases/download/v4.0.1/prometheus.yml"
@@ -402,15 +402,15 @@
   "body": "This patch release includes various bug fixes, many around image processing. Notably, the plugin version upgrade has also been fixed and works now.\r\nFurther, we forgot to mention a breaking change in the v4 release notes: We no longer support VectorChord `v0.3`, the minimum version is now `v0.4`. You can simply upgrade by changing the Postgres database image to a newer one. This can also be combined with upgrading to a later Postgres version. I.e., just changing the database image to `ghcr.io/immich-app/postgres:19-vectorchord1.5.0-upgrade` should be everything that's needed. For more details refer to the [v4 migration guide](https://immich.app/blog/v4-migration).\r\n\r\n## What's Changed\r\n### 🚨 Breaking Changes\r\n* chore(server)!: raise vchord minimum by @mertalev in https://github.com/immich-app/immich/pull/34271\r\n### 🐛 Bug fixes\r\n* fix(mobile): send the backup delay to the android worker by @santoshakil in https://github.com/immich-app/immich/pull/34014\r\n* fix(server): plugin version upgrade by @jrasm91 in https://github.com/immich-app/immich/pull/34218\r\n* fix(server): online returning library files by @jrasm91 in https://github.com/immich-app/immich/pull/34243\r\n* fix(server): allow saving jpeg images larger than 8192x8192 by @mertalev in https://github.com/immich-app/immich/pull/34246\r\n* fix(server): normalize embeddings when converting to halfvec by @mertalev in https://github.com/immich-app/immich/pull/34249\r\n* fix(server): handle colour interpretation in native core by @mertalev in https://github.com/immich-app/immich/pull/34279\r\n* fix(native): avoid gamma underflow by @mertalev in https://github.com/immich-app/immich/pull/34317\r\n* fix(ml): apply icc profiles by @mertalev in https://github.com/immich-app/immich/pull/34281\r\n* fix(mobile): hide version warning when version read fails by @santoshakil in https://github.com/immich-app/immich/pull/34292\r\n* fix(web): show contributor counts in shared album options by @tech00exploere in https://github.com/immich-app/immich/pull/34260\r\n* feat(backups): futo backups 1.47.0 by @nutgood in https://github.com/immich-app/immich/pull/34348\r\n\r\n**Full Changelog**: https://github.com/immich-app/immich/compare/v4.0.0...v4.0.1\r\n",
   "reactions": {
     "url": "https://api.github.com/repos/immich-app/immich/releases/491595665/reactions",
-    "total_count": 121,
-    "+1": 53,
+    "total_count": 140,
+    "+1": 61,
     "-1": 0,
     "laugh": 0,
-    "hooray": 23,
+    "hooray": 29,
     "confused": 0,
-    "heart": 34,
-    "rocket": 8,
-    "eyes": 3
+    "heart": 37,
+    "rocket": 9,
+    "eyes": 4
   },
   "mentions_count": 5
 }
