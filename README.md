@@ -38,22 +38,22 @@ Total: **562,621** lines of code across **2747** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 123,777 · **Forks**: 8,061 · **Open issues**: 10,018 · **Contributors**: 2,439
+- **Stars**: 123,936 · **Forks**: 8,075 · **Open issues**: 10,029 · **Contributors**: 2,439
 
 ## Totals (cumulative)
 
-- **Releases**: 334 · **Merged PRs**: 11538 · **Open PRs**: 163 · **Closed issues**: 9549 · **Open issues**: 469 · **Commits**: 12027
+- **Releases**: 334 · **Merged PRs**: 11538 · **Open PRs**: 169 · **Closed issues**: 9558 · **Open issues**: 471 · **Commits**: 12027
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 7 | 327 | 56 | 158 | 43 | 340 |
-| last60d | 2026-10-25 | 14 | 775 | 75 | 286 | 80 | 768 |
-| 90d | 2026-09-25 | 23 | 1138 | 91 | 475 | 130 | 1193 |
-| last180d | 2026-06-27 | 34 | 1855 | 128 | 1133 | 240 | 2236 |
-| 360d | 2025-12-29 | 52 | 3371 | 162 | 2174 | 326 | 4942 |
-| last720d | 2025-01-03 | 100 | 6328 | 163 | 5135 | 446 | 6141 |
+| 30d | 2026-11-25 | 7 | 325 | 62 | 160 | 45 | 340 |
+| last60d | 2026-10-26 | 14 | 769 | 81 | 294 | 81 | 768 |
+| 90d | 2026-09-26 | 23 | 1132 | 97 | 479 | 132 | 1193 |
+| last180d | 2026-06-28 | 34 | 1853 | 134 | 1140 | 242 | 2236 |
+| 360d | 2025-12-30 | 52 | 3371 | 168 | 2178 | 328 | 4942 |
+| last720d | 2025-01-04 | 100 | 6324 | 169 | 5140 | 448 | 6139 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for immich lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:02:37Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:51:29Z._
