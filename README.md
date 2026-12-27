@@ -14,7 +14,7 @@ x install immich
 
 ## Code insight
 
-Total: **562,643** lines of code across **2747** files in the top 5 languages.
+Total: **562,645** lines of code across **2747** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -38,22 +38,22 @@ Total: **562,643** lines of code across **2747** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 124,144 · **Forks**: 8,094 · **Open issues**: 10,033 · **Contributors**: 2,439
+- **Stars**: 124,335 · **Forks**: 8,111 · **Open issues**: 10,040 · **Contributors**: 2,439
 
 ## Totals (cumulative)
 
-- **Releases**: 334 · **Merged PRs**: 11539 · **Open PRs**: 172 · **Closed issues**: 9559 · **Open issues**: 474 · **Commits**: 12028
+- **Releases**: 334 · **Merged PRs**: 11540 · **Open PRs**: 182 · **Closed issues**: 9561 · **Open issues**: 479 · **Commits**: 12029
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 7 | 317 | 65 | 157 | 48 | 341 |
-| last60d | 2026-10-27 | 14 | 754 | 84 | 294 | 81 | 769 |
-| 90d | 2026-09-27 | 23 | 1127 | 100 | 475 | 135 | 1194 |
-| last180d | 2026-06-29 | 34 | 1846 | 137 | 1138 | 245 | 2237 |
-| 360d | 2025-12-31 | 52 | 3372 | 171 | 2174 | 331 | 4943 |
-| last720d | 2025-01-05 | 100 | 6323 | 172 | 5134 | 450 | 6138 |
+| 30d | 2026-11-27 | 7 | 311 | 74 | 153 | 51 | 234 |
+| last60d | 2026-10-28 | 14 | 736 | 94 | 293 | 84 | 673 |
+| 90d | 2026-09-28 | 23 | 1118 | 110 | 474 | 140 | 1037 |
+| last180d | 2026-06-30 | 34 | 1841 | 146 | 1137 | 250 | 2173 |
+| 360d | 2026-01-01 | 52 | 3373 | 181 | 2169 | 336 | 4878 |
+| last720d | 2025-01-06 | 100 | 6320 | 182 | 5129 | 455 | 6137 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for immich lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:43:44Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:34:04Z._
