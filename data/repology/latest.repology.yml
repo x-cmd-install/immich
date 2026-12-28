@@ -1,9 +1,33 @@
+- repo: fdroid
+  srcname: app.alextran.immich
+  binname: app.alextran.immich
+  visiblename: Immich
+  version: 4.0.0
+  origversion: null
+  status: legacy
+  summary: This is a client app for the self-hostable Immich Server
+  licenses:
+    - AGPL-3.0-only
+  categories:
+    - Cloud Storage & File Sync
+- repo: fdroid
+  srcname: app.alextran.immich
+  binname: app.alextran.immich
+  visiblename: Immich
+  version: 3.4.3
+  origversion: null
+  status: legacy
+  summary: This is a client app for the self-hostable Immich Server
+  licenses:
+    - AGPL-3.0-only
+  categories:
+    - Cloud Storage & File Sync
 - repo: aur
   srcname: immich
   binname: immich-server
   visiblename: immich-server
-  version: 3.4.3
-  origversion: 3.4.3-1
+  version: 4.0.1
+  origversion: 4.0.1-1
   status: newest
   summary: Self-hosted photos and videos backup tool (server and web client)
   maintainers:
@@ -15,8 +39,8 @@
   srcname: immich
   binname: immich-cli
   visiblename: immich-cli
-  version: 3.4.3
-  origversion: 3.4.3-1
+  version: 4.0.1
+  origversion: 4.0.1-1
   status: newest
   summary: Self-hosted photos and videos backup tool (command-line client)
   maintainers:
@@ -28,8 +52,8 @@
   srcname: immich-machine-learning
   binname: immich-machine-learning
   visiblename: immich-machine-learning
-  version: 3.4.3
-  origversion: 3.4.3-1
+  version: 4.0.1
+  origversion: 4.0.1-1
   status: newest
   summary: Machine learning server for the Immich photo management system
   maintainers:
@@ -41,33 +65,9 @@
   srcname: app.alextran.immich
   binname: app.alextran.immich
   visiblename: Immich
-  version: 3.4.2
+  version: 4.0.1
   origversion: null
-  status: outdated
-  summary: This is a client app for the self-hostable Immich Server
-  licenses:
-    - AGPL-3.0-only
-  categories:
-    - Cloud Storage & File Sync
-- repo: fdroid
-  srcname: app.alextran.immich
-  binname: app.alextran.immich
-  visiblename: Immich
-  version: 3.4.1
-  origversion: null
-  status: legacy
-  summary: This is a client app for the self-hostable Immich Server
-  licenses:
-    - AGPL-3.0-only
-  categories:
-    - Cloud Storage & File Sync
-- repo: fdroid
-  srcname: app.alextran.immich
-  binname: app.alextran.immich
-  visiblename: Immich
-  version: 3.4.0
-  origversion: null
-  status: legacy
+  status: newest
   summary: This is a client app for the self-hostable Immich Server
   licenses:
     - AGPL-3.0-only
@@ -77,7 +77,7 @@
   srcname: www/immich-cli
   binname: immich-cli
   visiblename: www/immich-cli
-  version: 3.4.3
+  version: 4.0.1
   origversion: null
   status: newest
   summary: Command line interface for Immich
@@ -89,7 +89,7 @@
   srcname: www/immich-ml
   binname: immich-ml
   visiblename: www/immich-ml
-  version: 3.4.3
+  version: 4.0.1
   origversion: null
   status: newest
   summary: Machine-learning service for Immich
@@ -101,7 +101,7 @@
   srcname: www/immich
   binname: immich
   visiblename: www/immich
-  version: 3.4.3
+  version: 4.0.1
   origversion: null
   status: newest
   summary: High performance self-hosted photo and video management solution
@@ -112,7 +112,7 @@
 - repo: homebrew
   srcname: immich-cli
   visiblename: immich-cli
-  version: 3.4.3
+  version: 4.0.1
   origversion: null
   status: newest
   summary: Command-line interface for self-hosted photo manager Immich
@@ -297,7 +297,7 @@
   visiblename: immich
   version: 3.4.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Self-hosted photo and video backup solution
   maintainers:
     - me@diogotc.com
@@ -313,7 +313,7 @@
   visiblename: immich-cli
   version: 3.4.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Self-hosted photo and video backup solution (command line interface)
   maintainers:
     - supermanitu@gmail.com
@@ -324,7 +324,7 @@
   visiblename: immich-ml
   version: 3.4.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Self-hosted photo and video backup solution (machine learning component)
   maintainers:
     - me@diogotc.com
@@ -338,7 +338,7 @@
 - repo: nix_unstable
   srcname: immich
   visiblename: immich
-  version: 3.4.3
+  version: 4.0.1
   origversion: null
   status: newest
   summary: Self-hosted photo and video backup solution
@@ -354,7 +354,7 @@
 - repo: nix_unstable
   srcname: immich-cli
   visiblename: immich-cli
-  version: 3.4.3
+  version: 4.0.1
   origversion: null
   status: newest
   summary: Self-hosted photo and video backup solution (command line interface)
@@ -365,7 +365,7 @@
 - repo: nix_unstable
   srcname: immich-ml
   visiblename: immich-ml
-  version: 3.4.3
+  version: 4.0.1
   origversion: null
   status: newest
   summary: Self-hosted photo and video backup solution (machine learning component)
@@ -378,10 +378,42 @@
   licenses:
     - AGPL-3.0-only
     - CC-BY-4.0
-- repo: wikidata
-  srcname: Q127016931
-  visiblename: immich
-  version: 3.4.2
-  origversion: null
+- repo: vaur
+  srcname: immich
+  binname: immich-cli
+  visiblename: immich-cli
+  version: 4.0.0
+  origversion: 4.0.0-1
   status: outdated
-  summary: self-hosted photo and video management software
+  summary: Self-hosted photos and videos backup tool (command-line client)
+  maintainers:
+    - aliu@aur
+    - countmurphy@aur
+  licenses:
+    - AGPL-3.0-only
+- repo: vaur
+  srcname: immich
+  binname: immich-server
+  visiblename: immich-server
+  version: 4.0.0
+  origversion: 4.0.0-1
+  status: outdated
+  summary: Self-hosted photos and videos backup tool (server and web client)
+  maintainers:
+    - aliu@aur
+    - countmurphy@aur
+  licenses:
+    - AGPL-3.0-only
+- repo: vaur
+  srcname: immich-machine-learning
+  binname: immich-machine-learning
+  visiblename: immich-machine-learning
+  version: 4.0.1
+  origversion: 4.0.1-1
+  status: newest
+  summary: Machine learning server for the Immich photo management system
+  maintainers:
+    - aliu@aur
+    - countmurphy@aur
+  licenses:
+    - AGPL-3.0-only
