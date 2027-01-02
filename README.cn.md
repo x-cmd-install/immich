@@ -38,22 +38,22 @@ x install immich
 
 ## 流行度
 
-- **Star**: 124,978 · **Fork**: 8,171 · **开放 issue**: 10,065 · **贡献者**: 2,439
+- **Star**: 125,065 · **Fork**: 8,182 · **开放 issue**: 10,074 · **贡献者**: 2,438
 
 ## 累计统计
 
-- **发布数**: 334 · **已合并 PR**: 11540 · **开放 PR**: 227 · **已关闭 issue**: 9567 · **开放 issue**: 498 · **提交数**: 12029
+- **发布数**: 334 · **已合并 PR**: 11539 · **开放 PR**: 230 · **已关闭 issue**: 9570 · **开放 issue**: 504 · **提交数**: 12029
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 7 | 262 | 117 | 149 | 67 | 234 |
-| last60d | 2026-11-02 | 13 | 704 | 138 | 285 | 97 | 673 |
-| 90d | 2026-10-03 | 19 | 1012 | 152 | 447 | 157 | 1037 |
-| last180d | 2026-07-05 | 32 | 1817 | 191 | 1043 | 259 | 2173 |
-| 360d | 2026-01-06 | 52 | 3336 | 225 | 2140 | 352 | 4878 |
-| last720d | 2025-01-11 | 100 | 6275 | 227 | 5095 | 472 | 6102 |
+| 30d | 2026-12-03 | 7 | 256 | 119 | 149 | 73 | 234 |
+| last60d | 2026-11-03 | 13 | 667 | 141 | 281 | 102 | 673 |
+| 90d | 2026-10-04 | 19 | 1007 | 155 | 444 | 162 | 1037 |
+| last180d | 2026-07-06 | 32 | 1791 | 194 | 1034 | 262 | 2173 |
+| 360d | 2026-01-07 | 52 | 3331 | 228 | 2136 | 358 | 4878 |
+| last720d | 2025-01-12 | 100 | 6269 | 230 | 5094 | 478 | 6100 |
 
 ## Release 资产
 
@@ -70,15 +70,6 @@ x install immich
 | [hwaccel.transcoding.yml](https://github.com/immich-app/immich/releases/download/v4.0.1/hwaccel.transcoding.yml) | 1.6 KiB | `other` |
 | [prometheus.yml](https://github.com/immich-app/immich/releases/download/v4.0.1/prometheus.yml) | 260 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/immich) 上共有 **32** 个发行版报告此项目。**12** 个 ✅ 已是最新上游版本，**18** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `4.0.1` | ✅ latest |
-| Nix unstable | `4.0.1` | ✅ latest |
-
 ## 改进这些数据
 
 immich 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `immich` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -88,4 +79,4 @@ immich 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T06:41:45Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T06:07:07Z._

@@ -38,22 +38,22 @@ Total: **562,645** lines of code across **2747** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 124,978 · **Forks**: 8,171 · **Open issues**: 10,065 · **Contributors**: 2,439
+- **Stars**: 125,065 · **Forks**: 8,182 · **Open issues**: 10,074 · **Contributors**: 2,438
 
 ## Totals (cumulative)
 
-- **Releases**: 334 · **Merged PRs**: 11540 · **Open PRs**: 227 · **Closed issues**: 9567 · **Open issues**: 498 · **Commits**: 12029
+- **Releases**: 334 · **Merged PRs**: 11539 · **Open PRs**: 230 · **Closed issues**: 9570 · **Open issues**: 504 · **Commits**: 12029
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 7 | 262 | 117 | 149 | 67 | 234 |
-| last60d | 2026-11-02 | 13 | 704 | 138 | 285 | 97 | 673 |
-| 90d | 2026-10-03 | 19 | 1012 | 152 | 447 | 157 | 1037 |
-| last180d | 2026-07-05 | 32 | 1817 | 191 | 1043 | 259 | 2173 |
-| 360d | 2026-01-06 | 52 | 3336 | 225 | 2140 | 352 | 4878 |
-| last720d | 2025-01-11 | 100 | 6275 | 227 | 5095 | 472 | 6102 |
+| 30d | 2026-12-03 | 7 | 256 | 119 | 149 | 73 | 234 |
+| last60d | 2026-11-03 | 13 | 667 | 141 | 281 | 102 | 673 |
+| 90d | 2026-10-04 | 19 | 1007 | 155 | 444 | 162 | 1037 |
+| last180d | 2026-07-06 | 32 | 1791 | 194 | 1034 | 262 | 2173 |
+| 360d | 2026-01-07 | 52 | 3331 | 228 | 2136 | 358 | 4878 |
+| last720d | 2025-01-12 | 100 | 6269 | 230 | 5094 | 478 | 6100 |
 
 ## Release assets
 
@@ -70,15 +70,6 @@ Total: **562,645** lines of code across **2747** files in the top 5 languages.
 | [hwaccel.transcoding.yml](https://github.com/immich-app/immich/releases/download/v4.0.1/hwaccel.transcoding.yml) | 1.6 KiB | `other` |
 | [prometheus.yml](https://github.com/immich-app/immich/releases/download/v4.0.1/prometheus.yml) | 260 B | `other` |
 
-## Distribution status
-
-Reported by **32** distros on [repology.org](https://repology.org/project/immich). **12** are ✅ on the latest upstream release, **18** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `4.0.1` | ✅ latest |
-| Nix unstable | `4.0.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for immich lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `immich` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +79,4 @@ Install metadata for immich lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:41:44Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:07:06Z._
